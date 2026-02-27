@@ -1,0 +1,24 @@
+{
+  "name": "aop-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Applied Operations Protocols — agent-executable compliance documentation for the Colorado AI Act and operational standards",
+  "keywords": ["mcp", "compliance", "colorado-ai-act", "ai-governance", "protocols", "agent-executable", "sb-24-205"],
+  "author": "Jeremy Tuite <jeremy@appliedoperationsprotocols.com>",
+  "license": "MIT",
+  "homepage": "https://appliedoperationsprotocols.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jeremytuite/aop-mcp-server"
+  },
+  "bin": {
+    "aop-mcp-server": "./index.js"
+  },
+  "main": "index.js",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
