@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      license_key:
+        type: string
+        description: "AOP license key (optional — browsing is free)"
+  commandFunction:
+    |-
+    (config) => ({
+      command: "node",
+      args: ["index.js"],
+      env: config.license_key ? { AOP_LICENSE_KEY: config.license_key } : {}
+    })
