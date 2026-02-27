@@ -2,8 +2,8 @@
 
 Agent-executable compliance documentation via the [Model Context Protocol](https://modelcontextprotocol.io).
 
-Built by [Applied Operations Protocols](https://appliedoperationsprotocols.com).
-
+Built by [Applied Operations Protocols](https://appliedoperationsprotocols.com/colorado-ai-act/deployer-package/).
+- [Colorado AI Act Deployer Package](https://appliedoperationsprotocols.com/colorado-ai-act/deployer-package/) — $2,500 done-for-you compliance documentation
 ## What is this?
 
 An MCP server that gives AI agents direct access to compliance protocols — starting with **Colorado AI Act (SB 24-205)** deployer documentation.
@@ -77,7 +77,7 @@ The MCP server connects to the AOP API at `aop-api.jeremytuite.workers.dev`. No 
 ## Links
 
 - [Applied Operations Protocols](https://appliedoperationsprotocols.com)
-- [Colorado AI Act Overview](https://appliedoperationsprotocols.com/colorado-ai-act)
+- [Colorado AI Act Deployer Package](https://appliedoperationsprotocols.com/colorado-ai-act/deployer-package/) — $2,500 done-for-you compliance documentation- [Colorado AI Act Overview](https://appliedoperationsprotocols.com/colorado-ai-act/deployer-package//colorado-ai-act)
 - [AOP CLI](https://www.npmjs.com/package/aop-protocol-cli)
 
 ## License
